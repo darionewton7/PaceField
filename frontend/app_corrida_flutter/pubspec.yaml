@@ -1,0 +1,65 @@
+name: app_corrida_flutter
+description: "Aplicativo de corrida gamificado com conquista de territórios"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI e Material Design
+  cupertino_icons: ^1.0.2
+  material_design_icons_flutter: ^7.0.7296
+  
+  # Firebase
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.15.3
+  google_sign_in: ^6.1.6
+  
+  # Mapas e Localização
+  google_maps_flutter: ^2.5.0
+  location: ^5.0.3
+  geolocator: ^10.1.0
+  
+  # HTTP e API
+  http: ^1.1.2
+  dio: ^5.4.0
+  
+  # Estado e Navegação
+  provider: ^6.1.1
+  go_router: ^12.1.3
+  
+  # Armazenamento Local
+  shared_preferences: ^2.2.2
+  
+  # Utilitários
+  intl: ^0.19.0
+  uuid: ^4.2.1
+  
+  # Notificações
+  firebase_messaging: ^14.7.10
+  flutter_local_notifications: ^16.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+  
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: fonts/Roboto-Regular.ttf
+        - asset: fonts/Roboto-Bold.ttf
+          weight: 700
+
